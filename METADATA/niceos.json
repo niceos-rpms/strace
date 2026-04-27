@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:strace:strace:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "gzip",
+      "libacl-devel",
+      "libaio-devel"
+    ],
+    "Requires": [
+      "strace = 6.18-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/strace@6.18-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "9ef3797310045d8abfcd6a54cf00af546a53c763b24c94eb525587d89eb2bcdf",
+  "metadata_format": 2,
+  "package_dir": "strace",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/strace.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "strace-6.18.tar.xz",
+        "gost12": "4765799b6118f91a65445ac496587ed8642dc46d5f7a00125fb741651e758690",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "strace-6.18.tar.xz",
+        "remote_url": "https://strace.io/files/6.18/strace-6.18.tar.xz",
+        "sha256": "0ad5dcba973a69e779650ef1cb335b12ee60716fc7326609895bd33e6d2a7325",
+        "size": 2722572,
+        "token": "https://strace.io/files/6.18/strace-6.18.tar.xz",
+        "wanted": "strace-6.18.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "6.18-1",
+    "gost12": "a4b52c0af06c114334440ea5aff06f82b317d0b427d5d6ed92848bdcc1a02569",
+    "license": "LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later AND BSD-2-Clause AND BSD-3-Clause AND (GPL-1.0-or-later WITH Linux-syscall-note) AND (GPL-2.0-or-later WITH Linux-syscall-note) AND (GPL-2.0-only WITH Linux-syscall-note) AND (LGPL-2.0-or-later WITH Linux-syscall-note) AND (LGPL-2.1-or-later WITH Linux-syscall-note) AND ((GPL-2.0-only WITH Linux-syscall-note) OR Linux-OpenIB) AND ((GPL-2.0-only WITH Linux-syscall-note) OR MIT) AND ((GPL-2.0-or-later WITH Linux-syscall-note) OR BSD-3-Clause) AND ISC AND X11 AND FSFAP AND FSFUL AND FSFULLR AND FSFULLRWD",
+    "name_tag": "strace",
+    "preprocessed_sha256": "075c40947a0a2558d3e901cb238f91b41e3ec3244a16d535b1e812eaf14d8f34",
+    "release": "1",
+    "sha256": "aeda12bfa83d0ff6c1c6b6021f7dee64489790f1105c9a1710e427122f055736",
+    "summary": "System call tracer",
+    "url": "https://strace.io/",
+    "version": "6.18"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "strace.io"
+    ]
+  }
+}

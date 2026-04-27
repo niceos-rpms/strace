@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://strace.io/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later AND BSD-2-Clause AND BSD-3-Clause AND (GPL-1.0-or-later WITH Linux-syscall-note) AND (GPL-2.0-or-later WITH Linux-syscall-note) AND (GPL-2.0-only WITH Linux-syscall-note) AND (LGPL-2.0-or-later WITH Linux-syscall-note) AND (LGPL-2.1-or-later WITH Linux-syscall-note) AND ((GPL-2.0-only WITH Linux-syscall-note) OR Linux-OpenIB) AND ((GPL-2.0-only WITH Linux-syscall-note) OR MIT) AND ((GPL-2.0-or-later WITH Linux-syscall-note) OR BSD-3-Clause) AND ISC AND X11 AND FSFAP AND FSFUL AND FSFULLR AND FSFULLRWD"
+          }
+        }
+      ],
+      "name": "strace",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "strace"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.18-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "aeda12bfa83d0ff6c1c6b6021f7dee64489790f1105c9a1710e427122f055736"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9ef3797310045d8abfcd6a54cf00af546a53c763b24c94eb525587d89eb2bcdf"
+        }
+      ],
+      "purl": "pkg:rpm/strace@6.18-1",
+      "type": "library",
+      "version": "6.18-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0ad5dcba973a69e779650ef1cb335b12ee60716fc7326609895bd33e6d2a7325"
+        }
+      ],
+      "name": "strace-6.18.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://strace.io/files/6.18/strace-6.18.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "strace-6.18.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://strace.io/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later AND BSD-2-Clause AND BSD-3-Clause AND (GPL-1.0-or-later WITH Linux-syscall-note) AND (GPL-2.0-or-later WITH Linux-syscall-note) AND (GPL-2.0-only WITH Linux-syscall-note) AND (LGPL-2.0-or-later WITH Linux-syscall-note) AND (LGPL-2.1-or-later WITH Linux-syscall-note) AND ((GPL-2.0-only WITH Linux-syscall-note) OR Linux-OpenIB) AND ((GPL-2.0-only WITH Linux-syscall-note) OR MIT) AND ((GPL-2.0-or-later WITH Linux-syscall-note) OR BSD-3-Clause) AND ISC AND X11 AND FSFAP AND FSFUL AND FSFULLR AND FSFULLRWD"
+          }
+        }
+      ],
+      "name": "strace",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "strace"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.18-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "aeda12bfa83d0ff6c1c6b6021f7dee64489790f1105c9a1710e427122f055736"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9ef3797310045d8abfcd6a54cf00af546a53c763b24c94eb525587d89eb2bcdf"
+        }
+      ],
+      "purl": "pkg:rpm/strace@6.18-1",
+      "type": "library",
+      "version": "6.18-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
